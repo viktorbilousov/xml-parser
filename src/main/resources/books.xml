@@ -1,0 +1,10 @@
+<library>
+    <book id="1">
+        <title>Effective Java</title>
+        <author>Joshua Bloch</author>
+    </book>
+    <book id="2">
+        <title>Clean Code</title>
+        <author>Robert C. Martin</author>
+    </book>
+</library>

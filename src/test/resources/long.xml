@@ -1,0 +1,1867 @@
+<MESSAGE>
+    <CMD type="A">Activity</CMD>
+    <MODULE type="A">getActivity</MODULE>
+    <APPLICATION type="A">EQC_F4VCO539</APPLICATION>
+    <SPECIFICATION_VERSION type="A">3.0</SPECIFICATION_VERSION>
+    <COMPONENT type="A">CSysAppBus</COMPONENT>
+    <HOST type="A">172.29.149.211(SVSGHEIBUSPRD05)</HOST>
+    <PID type="A">15620</PID>
+    <STARTUP type="A">2025-05-13T02:34:29,888Z</STARTUP>
+    <CURRENT type="A">2025-05-19T17:16:34,974Z</CURRENT>
+    <COUNT type="I8">19032</COUNT>
+    <INTERVAL type="I8">30000</INTERVAL>
+    <SERVICES_PROCESS_TIME type="I8">1423201</SERVICES_PROCESS_TIME>
+    <SERVICES_CALLS type="I8">35382</SERVICES_CALLS>
+    <SERVICES_RATE type="F8">0.0024910664646766514</SERVICES_RATE>
+    <DAEMON type="A">tcp:svsgheibusprd05.sg.prod:10000</DAEMON>
+    <SERVICE type="A">10000</SERVICE>
+    <NETWORK type="A">svsgheibusprd05.sg.prod;239.1.2.10</NETWORK>
+    <EXTENDED_DATA_INTERVAL type="I4">4</EXTENDED_DATA_INTERVAL>
+    <EXTENDED_DATA type="L" size="4">
+        <THREAD_INFO type="L" size="1">
+            <THREAD_COUNT type="I4">13</THREAD_COUNT>
+        </THREAD_INFO>
+        <CPU_LOAD type="L" size="2">
+            <SYSTEM type="F8">0.2519662275299358</SYSTEM>
+            <PROCESS type="F8">0.003970606567626759</PROCESS>
+        </CPU_LOAD>
+        <SERVICE_STATISTICS type="L" size="3">
+            <BUS type="L" size="10">
+                <COMPONENT type="A">CSysAppBus</COMPONENT>
+                <CURRENT type="A">2025-05-19T17:16:35,131Z</CURRENT>
+                <STARTUP type="A">2025-05-13T02:34:33,005Z</STARTUP>
+                <SERVICES type="L" size="61">
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getRegisteredPJobs</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">179</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">70</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:36:00,081Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>179</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">0</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getRegisteredPJobs.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getPortMapping</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">175</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">9202</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:36:00,144Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>166</item>
+                            <item>6</item>
+                            <item>3</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">32</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">41</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getPortMapping.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">startProcessJob</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">170</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">719181</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:36:04,018Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>32</item>
+                            <item>4</item>
+                            <item>65</item>
+                            <item>33</item>
+                            <item>10</item>
+                            <item>5</item>
+                            <item>4</item>
+                            <item>0</item>
+                            <item>4</item>
+                            <item>1</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>10</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">1000</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">345</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">3828</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.startProcessJob.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">downloadEqpRecipeBody</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" />
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.downloadEqpRecipeBody.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getConfigurationNames</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getConfigurationNames.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">resume</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.resume.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getChambersMachineState</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">28682</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">50645</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T17:16:25,607Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>28678</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">1000</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">3</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getChambersMachineState.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">startAMSPlan</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.startAMSPlan.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">exit</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.exit.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">validateBatch</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">137</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">109735</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T15:12:36,797Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>60</item>
+                            <item>43</item>
+                            <item>24</item>
+                            <item>3</item>
+                            <item>2</item>
+                            <item>2</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">500</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">566</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">805</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.validateBatch.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getConfiguration</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getConfiguration.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getLogInfo</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getLogInfo.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">onInitEagerLoadJammyClassesService</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.onInitEagerLoadJammyClassesToReduceStartUpTime</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getAvailableAutoLoadPort</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getAvailableAutoLoadPort.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">abortPJob</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">10</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">7076</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-18T06:49:08,253Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>0</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>2</item>
+                            <item>2</item>
+                            <item>4</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">630</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">625</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.abortPJob.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">GetDispList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.GetDispList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getPJobsAndStatusAndMsgList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getPJobsAndStatusAndMsgList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getPJobTaskList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getPJobTaskList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getR2RFeedForwards</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getR2RFeedForwards.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getActivity</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getActivity.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getAdvisories</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getAdvisories.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getMergedCfg</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getMergedConfiguration.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getStatus</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getStatus.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getDispatchList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getDispatchList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">stopProcessing</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.stopProcessing.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">machCmd</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.machCmd.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getR2RRunIds</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getR2RRunIds.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getR2RSettings</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getR2RSettings.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getServiceStatistics</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getServiceStatistics.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getTLMsgList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getTLMsgList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">abortPJobAuto</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.abortPJobAuto.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getCassetteRecipeConfigurations</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">40</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">832</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:35:50,823Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>40</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">15</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">20</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getCassetteRecipeConfigurations.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getConfigurationParameter</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getCfgParam.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">abortProcessing</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.abortProcessing.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getPJobInfo</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getPJobInfo.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getControlList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getControlList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getAlarmEventList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getAlarmEventList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getR2RBatchMeasurementValues</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getR2RBatchMeasurementValues.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">triggerStateInfoAction</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">337</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">82114</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:36:11,420Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>231</item>
+                            <item>47</item>
+                            <item>27</item>
+                            <item>10</item>
+                            <item>13</item>
+                            <item>2</item>
+                            <item>1</item>
+                            <item>1</item>
+                            <item>2</item>
+                            <item>2</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">250</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">63</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">167</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.triggerStateInfoAction.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getServiceList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getServiceList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getR2ROutputs</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getR2ROutputs.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getLotAttributeNamesForTestRecipeRun</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">40</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">790</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:35:50,839Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>39</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">16</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">19</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getLotAttributeNamesForTestRecipeRun.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">haltPJob</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.haltPJob.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getSystemProperties</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getSystemProperties.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">startProcessJobAuto</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.startProcessJobAuto.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getAMSPlans</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getAMSPlans.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getThreadInfo</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getThreadInfo.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getEquipmentDispatchingContributions</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">4778</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">426361</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T17:16:25,859Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>4764</item>
+                            <item>6</item>
+                            <item>4</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                            <item>1</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">500</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">79</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">84</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getEquipmentDispatchingContributions.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getMemoryInfo</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getMemoryInfo.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getSubscriberList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getSubscriptions.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getManifestData</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.getManifestData.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getR2RLotAndWaferData</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getR2RLotAndWaferData.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">uploadMachineLog</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.uploadMachineLog.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">changeAMSPlanStatus</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.changeAMSPlanStatus.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getParametersForPJobSetup</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">172</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">15543</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:36:00,159Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>165</item>
+                            <item>3</item>
+                            <item>2</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>2</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">250</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">15</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">59</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getParametersForPJobSetup.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getStateInfo</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">662</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">1652</SERVICE_TIME>
+                        <LAST_CALL type="D">2025-05-19T16:36:13,626Z</LAST_CALL>
+                        <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                            <item>662</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                            <item>0</item>
+                        </CALL_DISTRIBUTION>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4">1</EWMA_VALUE>
+                        <SUBJECTS type="Array" arrayType="A" size="1">
+                            <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getStateInfo.F4VCO539</item>
+                        </SUBJECTS>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">setLoggerProperty</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.setLoggerProperty.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getEqpRecipeList</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getEqpRecipeList.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">showMessage</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.showMessage.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">setLogLevel</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.0</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">SYSTEMCONTROL</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.SystemControl.setLogLevel.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                    <SERVICE type="L" size="11">
+                        <SERVICE_NAME type="A">getEqpRecipeBody</SERVICE_NAME>
+                        <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+                        <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+                        <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+                        <SERVICE_TIME type="I8">0</SERVICE_TIME>
+                        <LAST_CALL type="D" nil="true" /><CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                        <item>0</item>
+                    </LAST_CALL>
+                        <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+                        <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+                        <EWMA_VALUE type="I4" nil="true" /><SUBJECTS type="Array" arrayType="A" size="1">
+                        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.getEqpRecipeBody.F4VCO539</item>
+                    </EWMA_VALUE>
+                    </SERVICE>
+                </SERVICES>
+                <SERVICES_PROCESS_TIME type="I8">1423201</SERVICES_PROCESS_TIME>
+                <SERVICES_CALLS type="I8">35382</SERVICES_CALLS>
+                <LISTEN_SERVICES type="A" nil="true" /><LISTEN_SERVICES_PROCESS_TIME type="I8">0</LISTEN_SERVICES>
+                <LISTEN_SERVICES_CALLS type="I8">0</LISTEN_SERVICES_CALLS>
+                <BUS_NAME type="A">standard</BUS_NAME>
+            </BUS>
+            <BUS type="L" size="10">
+                <COMPONENT type="A">CSysAppBus</COMPONENT>
+                <CURRENT type="A">2025-05-19T17:16:35,131Z</CURRENT>
+                <STARTUP type="A">2025-05-13T02:34:33,005Z</STARTUP>
+                <SERVICES type="A" nil="true" /><SERVICES_PROCESS_TIME type="I8">0</SERVICES>
+                <SERVICES_CALLS type="I8">0</SERVICES_CALLS>
+                <LISTEN_SERVICES type="A" nil="true" /><LISTEN_SERVICES_PROCESS_TIME type="I8">0</LISTEN_SERVICES>
+                <LISTEN_SERVICES_CALLS type="I8">0</LISTEN_SERVICES_CALLS>
+                <BUS_NAME type="A">postOffice</BUS_NAME>
+            </BUS>
+            <BUS type="L" size="10">
+                <COMPONENT type="A">CSysAppBus</COMPONENT>
+                <CURRENT type="A">2025-05-19T17:16:35,131Z</CURRENT>
+                <STARTUP type="A">2025-05-13T02:34:33,005Z</STARTUP>
+                <SERVICES type="A" nil="true" /><SERVICES_PROCESS_TIME type="I8">0</SERVICES>
+                <SERVICES_CALLS type="I8">0</SERVICES_CALLS>
+                <LISTEN_SERVICES type="A" nil="true" /><LISTEN_SERVICES_PROCESS_TIME type="I8">0</LISTEN_SERVICES>
+                <LISTEN_SERVICES_CALLS type="I8">0</LISTEN_SERVICES_CALLS>
+                <BUS_NAME type="A">rudolph</BUS_NAME>
+            </BUS>
+        </SERVICE_STATISTICS>
+        <MEMORY_INFO type="L" size="8">
+            <TOTAL_MEMORY type="I8">70254592</TOTAL_MEMORY>
+            <TOTAL_MEMORY_DESCRIPTION type="A">The memory currently reserved for the Java Virtual Machine (in Byte).</TOTAL_MEMORY_DESCRIPTION>
+            <FREE_MEMORY type="I8">18345608</FREE_MEMORY>
+            <FREE_MEMORY_DESCRIPTION type="A">The free part of the total memory (in Byte).</FREE_MEMORY_DESCRIPTION>
+            <MAX_MEMORY type="I8">100663296</MAX_MEMORY>
+            <MAX_MEMORY_DESCRIPTION type="A">The maximum that may be used by the Java Virtual Machine (in Byte).</MAX_MEMORY_DESCRIPTION>
+            <MEMORY_INFO type="A">49 MB of 96 MB used</MEMORY_INFO>
+            <MEMORY_INFO_DESCRIPTION type="A">The used memory is calculated as ''(TOTAL_MEMORY - FREE_MEMORY)/1024/1024''</MEMORY_INFO_DESCRIPTION>
+        </MEMORY_INFO>
+    </EXTENDED_DATA>
+</MESSAGE>

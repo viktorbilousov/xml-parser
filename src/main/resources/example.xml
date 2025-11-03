@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MESSAGE>
+    <CMD type="A">EVENT_REPORT</CMD>
+    <MID type="A">F4VCO539</MID>
+    <MTY type="A">E</MTY>
+    <TID type="U4">14721675</TID>
+    <ECD type="U4">30013</ECD>
+    <ETX type="A">An Event that was not expected was received from the machine.</ETX>
+    <CEID type="A">61072</CEID>
+    <EVENT_ID type="A">61072</EVENT_ID>
+    <DATAID type="U4">153866877</DATAID>
+    <CEID type="U4">61072</CEID>
+    <DATE_TIME type="A">2025-05-20 01:11:32+08:00</DATE_TIME>
+    <CONTENTS>
+        <ID Attr="1" Attr2="2">HEllO</ID>
+        <PARAMETER>WORLD</PARAMETER>
+    </CONTENTS>
+</MESSAGE>
+
+<?xml version='1.0' encoding='UTF-8'?>
+<MESSAGE>
+<CMD type="A">EVENT_REPORT</CMD>
+<MID type="A">F4VCO539</MID>
+<MTY type="A">E</MTY>
+<TID type="U4">14721675</TID>
+<ECD type="U4">30013</ECD>
+<ETX type="A">An Event that was not expected was received from the machine.</ETX>
+<CEID type="A">61072</CEID>
+<EVENT_ID type="A">61072</EVENT_ID>
+<DATAID type="U4">153866877</DATAID>
+<CEID type="U4">61072</CEID>
+<DATE_TIME type="A">2025-05-20 01:11:32+08:00</DATE_TIME>
+<CONTENTS>
+    <ID Attr="1" Attr2="2">HEllO</ID>
+    <PARAMETER>WORLD</PARAMETER>
+</CONTENTS>
+</MESSAGE>

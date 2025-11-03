@@ -1,0 +1,5 @@
+<SERVICE type="L" size="11">
+    <SERVICE_NAME type="A">downloadEqpRecipeBody</SERVICE_NAME>
+    <LAST_CALL type="D" nil="true"/>
+    <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+</SERVICE>

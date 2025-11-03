@@ -1,0 +1,8 @@
+<SERVICE type="L" size="11">
+    <SERVICE_NAME type="A">downloadEqpRecipeBody
+    <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+    <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+    <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+    <SERVICE_TIME type="I8">0</SERVICE_TIME>
+    <LAST_CALL type="D" nil="true"/>
+</SERVICE>

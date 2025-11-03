@@ -1,0 +1,31 @@
+<SERVICE type="L" size="11">
+    <SERVICE_NAME type="A">downloadEqpRecipeBody</SERVICE_NAME>
+    <SERVICE_VERSION type="A">4.6.x</SERVICE_VERSION>
+    <SERVICE_TYPE type="A">COMMAND</SERVICE_TYPE>
+    <SERVICE_CALLS type="I8">0</SERVICE_CALLS>
+    <SERVICE_TIME type="I8">0</SERVICE_TIME>
+    <LAST_CALL type="D" nil="true"/>
+    <CALL_DISTRIBUTION type="Array" arrayType="I4" size="15">
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+    </CALL_DISTRIBUTION>
+    <CALL_DISTRIBUTION_INTERVAL type="I4">125</CALL_DISTRIBUTION_INTERVAL>
+    <LAST_CALL_DURATION type="I8">0</LAST_CALL_DURATION>
+    <EWMA_VALUE type="I4" nil="true"/>
+    <SUBJECTS type="Array" arrayType="A" size="1">
+        <item>RF360.SG.NA.Prod.Equipment.EQC.Command.downloadEqpRecipeBody.F4VCO539</item>
+    </SUBJECTS>
+</SERVICE>
