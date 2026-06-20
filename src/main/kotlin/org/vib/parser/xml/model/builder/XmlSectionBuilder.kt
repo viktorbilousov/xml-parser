@@ -6,7 +6,10 @@ import org.vib.toolbox.builders.MapBuilder
 import kotlin.collections.iterator
 
 
-class XmlSectionBuilder internal constructor(var name: String,  val attributes:  MutableMap<String, Any> = mutableMapOf()): Builder<XmlEntry>{
+class XmlSectionBuilder internal constructor(var name: String,
+                                             val attributes:  MutableMap<String, Any> = mutableMapOf(),
+                                             private val headerAttributes: MutableMap<String, String>? = null,
+): Builder<XmlEntry>{
         
         val children = mutableListOf<XmlEntry>()
         
@@ -134,6 +137,6 @@ class XmlSectionBuilder internal constructor(var name: String,  val attributes: 
         
         override fun build(): XmlEntry {
             require(name.isNotBlank()) {"Name is empty!"}
-            return XmlEntry( name, children, attributes.mapValues{it.value.toString()})
+            return XmlEntry( name, children, attributes.mapValues{it.value.toString()}, headerAttributes)
         }
     }

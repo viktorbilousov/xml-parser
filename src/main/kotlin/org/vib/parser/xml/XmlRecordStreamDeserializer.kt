@@ -58,12 +58,10 @@ class XmlRecordStreamDeserializer(val checkCloseTag: Boolean = false) : AStreamD
                 reader.goForward(2)
                 return break
             }
-            val key = reader.readTo('=', matchPosition = MatchPosition.BEFORE) ?: error("Canon parse xml header: illegal key!")
+            val key = reader.readTo('=', matchPosition = MatchPosition.BEFORE, readLimit = IHistoryReader.ReadLimit.BUFFER_SIZE, nullIfNotFound = true) ?: error("Canon parse xml header: illegal key!")
             reader.goForward(2) // skip = and "
-            if(delimiter == null) {
-                delimiter = reader.peekCurrent() ?: error("Canon parse xml header: illegal value!")
-            }
-            val value = reader.readTo(delimiter,  matchPosition = MatchPosition.BEFORE) ?: error("Canon parse xml header: illegal value!")
+            delimiter = reader.peekCurrent() ?: error("Canon parse xml header: illegal value!")
+            val value = reader.readTo(delimiter,  matchPosition = MatchPosition.BEFORE, readLimit = IHistoryReader.ReadLimit.BUFFER_SIZE, nullIfNotFound = true) ?: error("Canon parse xml header: illegal value!")
 
             reader.goForward()
 
@@ -112,12 +110,14 @@ class XmlRecordStreamDeserializer(val checkCloseTag: Boolean = false) : AStreamD
 
                     if(checkCloseTag){
                         val expectedName = stack.lastOrNull()?.name
-                        requireOrUnfinished(expectedName == null) {"Unexpected Close tag!"}
+                        requireOrUnfinished(expectedName != null) {"Unexpected Close tag!"}
 
                         val tag = reader.readTo('>',
-                            matchPosition = MatchPosition.AFTER,
+                            matchPosition = MatchPosition.BEFORE,
                             nullIfNotFound = true,
                             resetOnFail = true)
+
+                        reader.goForward()
 
                         requireOrUnfinished(tag != null) { "Cannot find end of close tag `${stack.lastOrNull()?.name}`" }
 
@@ -130,6 +130,7 @@ class XmlRecordStreamDeserializer(val checkCloseTag: Boolean = false) : AStreamD
                             reader.goForwardTo(
                                 ">",
                                 matchPosition = MatchPosition.AFTER,
+                                readLimit = IHistoryReader.ReadLimit.BUFFER_SIZE,
                                 resetOnFail = true
                             )
                         ) { "Cannot find end of close tag `${stack.lastOrNull()?.name}`" }
@@ -138,10 +139,12 @@ class XmlRecordStreamDeserializer(val checkCloseTag: Boolean = false) : AStreamD
 
                     val textValue = currentText?.ifBlank { null }
 
+                    val header = if(stack.isEmpty()) context.recordContext.params["XML-Schema"] as? Map<String, String> else null
+
                     val completedEntry = if (textValue != null) {
-                        XmlEntry(finished.name, textValue, finished.attributes)
+                        XmlEntry(finished.name, textValue, finished.attributes, headerAttributes = header)
                     } else {
-                        XmlEntry(finished.name, finished.children, finished.attributes)
+                        XmlEntry(finished.name, finished.children, finished.attributes, headerAttributes = header)
                     }
 
                     if (stack.isEmpty()) {
@@ -158,7 +161,7 @@ class XmlRecordStreamDeserializer(val checkCloseTag: Boolean = false) : AStreamD
                 else {
                     reader.goBack()
                     reader.skipSpaces()
-                    val tag = reader.readTo(' ', '>', '/', matchPosition = MatchPosition.BEFORE)
+                    val tag = reader.readTo(' ', '>', '/', matchPosition = MatchPosition.BEFORE, readLimit = IHistoryReader.ReadLimit.BUFFER_SIZE)
                         ?: throw UnfinishedObjectException("No Tag name found!")
                     val attributes: MutableMap<String, String> = mutableMapOf()
 
@@ -169,11 +172,11 @@ class XmlRecordStreamDeserializer(val checkCloseTag: Boolean = false) : AStreamD
                         if (next == '>' || next == '/') {
                             break
                         }
-                        key = reader.readTo('=', matchPosition = MatchPosition.BEFORE)!!.trim()
+                        key = reader.readTo('=', matchPosition = MatchPosition.BEFORE, readLimit = IHistoryReader.ReadLimit.BUFFER_SIZE)!!.trim()
                         reader.goForward()
                         reader.skipSpaces()
                         delimiter = reader.readChar() ?: throw UnfinishedObjectException("Error by reading value of attr $key")
-                        value = reader.readTo(delimiter, matchPosition = MatchPosition.BEFORE)
+                        value = reader.readTo(delimiter, matchPosition = MatchPosition.BEFORE, readLimit = IHistoryReader.ReadLimit.BUFFER_SIZE)
                             ?: throw UnfinishedObjectException("Error by reading value of attr $key")
 
                         reader.goForward()
@@ -209,71 +212,12 @@ class XmlRecordStreamDeserializer(val checkCloseTag: Boolean = false) : AStreamD
                 }
             }
             else{
+                // content
                 reader.goForward()
                 currentText = reader.readTo('<', matchPosition = MatchPosition.BEFORE)!!
             }
         }
 
-    }
-
-    /**
-     * Reads XML from [XMLStreamReader] and returns the root XmlEntry.
-     */
-    private fun readXmlEntry(reader: XMLStreamReader, historyReader: HistoryReader): XmlEntry {
-        val stack = ArrayDeque<XmlEntry>()
-        var currentText = StringBuilder()
-        var root: XmlEntry? = null
-
-        while (reader.hasNext()) {
-            when (reader.next()) {
-                XMLStreamConstants.START_ELEMENT -> {
-                    // Create attributes map
-                    val attributes = (0 until reader.attributeCount).associate {
-                        reader.getAttributeLocalName(it) to reader.getAttributeValue(it)
-                    }
-
-                    // Push new entry
-                    val entry = XmlEntry(
-                        name = reader.localName,
-                        value = null,
-                        children = mutableListOf(),
-                        attributes = attributes
-                    )
-                    stack.addLast(entry)
-                    currentText = StringBuilder()
-                }
-
-                XMLStreamConstants.CHARACTERS -> {
-                    val text = reader.text.trim()
-                    if (text.isNotEmpty()) {
-                        currentText.append(text)
-                    }
-                }
-
-                XMLStreamConstants.END_ELEMENT -> {
-                    val finished = stack.removeLast()
-                    val textValue = currentText.toString().ifBlank { null }
-
-                    val completedEntry = if (textValue != null) {
-                        XmlEntry(finished.name, textValue, finished.attributes)
-                    } else {
-                        XmlEntry(finished.name, (finished.children), finished.attributes)
-                    }
-
-                    if (stack.isEmpty()) {
-                        root = completedEntry
-                        return root
-                    } else {
-                        val parent = stack.removeLast()
-                        val updatedChildren = parent.children.toMutableList() + completedEntry
-                        stack.addLast(XmlEntry(parent.name, updatedChildren, parent.attributes))
-                    }
-                    currentText = StringBuilder()
-                }
-            }
-        }
-
-         throw UnfinishedObjectException("No root element found!")
     }
 
 

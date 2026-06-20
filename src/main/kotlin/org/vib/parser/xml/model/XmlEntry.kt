@@ -8,16 +8,18 @@ class XmlEntry (
     val value: String?,
     val children: List<XmlEntry>,
     val attributes: Map<String, String>,
+    val headerAttributes: Map<String, String>? = null
 ){
     val isSection = children.isNotEmpty() && value == null
     val isEmptyValue =  children.isEmpty() && value == null // <TAG attr=value />
+    val hasHeader = headerAttributes != null
 
-    constructor(name: String, value: String, attributes: Map<String, String>? = null): this(
-        name, value, listOf(), attributes ?: mapOf()
+    constructor(name: String, value: String, attributes: Map<String, String>? = null, headerAttributes: Map<String, String>? = null): this(
+        name, value, listOf(), attributes ?: mapOf(), headerAttributes
     )
 
-    constructor( name: String, children: List<XmlEntry>, attributes: Map<String, String>? = null): this(
-        name, null, children, attributes ?: mapOf()
+    constructor( name: String, children: List<XmlEntry>, attributes: Map<String, String>? = null,  headerAttributes: Map<String, String>? = null): this(
+        name, null, children, attributes ?: mapOf(), headerAttributes
     )
 
 
@@ -34,6 +36,14 @@ class XmlEntry (
     }
 
     private fun writeToStringBuilder(intend: Int, sb: StringBuilder){
+        if(hasHeader){
+            sb.repeat("\t", intend)
+            sb.append("<?xml")
+            for (entry in headerAttributes!!) {
+                sb.append(" ").append(entry.key).append("=\"").append(entry.value).append("\"")
+            }
+            sb.append("?>\n")
+        }
         sb.repeat("\t", intend)
         sb.append("<").append(name)
 

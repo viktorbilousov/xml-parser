@@ -3,8 +3,8 @@ package org.vib.parser.xml.model.builder
 import org.vib.parser.xml.model.XmlEntry
 
 
-fun xml(name: String, sectionBuilder: XmlSectionBuilder.() -> Unit): XmlEntry {
-    return XmlSectionBuilder(name).apply(sectionBuilder).build()
+fun xml(name: String, header: Map<String, String>? = null, sectionBuilder: XmlSectionBuilder.() -> Unit): XmlEntry {
+    return XmlSectionBuilder(name, headerAttributes = header?.toMutableMap()).apply(sectionBuilder).build()
 }
 fun xmlParameter(name: String, builder: XmlParameterBuilder.() -> Unit): XmlEntry {
     return XmlParameterBuilder(name).apply(builder).build()

@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "org.vib"
-version = "1.0.0"
+version = "1.0.0-SNAPSHOT"
 
 
 publishing {
@@ -65,7 +65,7 @@ dependencies {
 
     implementation("org.vib:toolbox:1.4-SNAPSHOT")
     implementation("org.vib:logs-processing:1.3.0-SNAPSHOT")
-    implementation("org.vib:sml:1.1.1-SNAPSHOT")
+    implementation("org.vib:sml:2.0.0-SNAPSHOT")
 
     implementation("org.slf4j:slf4j-api:2.0.17")
 
@@ -80,6 +80,7 @@ dependencies {
 
 //    testImplementation("org.apache.logging.log4j:log4j-core:2.23.1")
 //    testImplementation("org.apache.logging.log4j:log4j-slf4j2-impl:2.23.1")
+    implementation(kotlin("stdlib-jdk8"))
 }
 
 tasks.test {
