@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.2.21"
+    kotlin("jvm") version "2.3.20"
     `java-library`
     `maven-publish`
 }
@@ -64,7 +64,7 @@ repositories {
 dependencies {
 
     implementation("org.vib:toolbox:1.4-SNAPSHOT")
-    implementation("org.vib:logs-processing:1.3.0-SNAPSHOT")
+    implementation("org.vib:logs-processing:1.3.1-SNAPSHOT")
     implementation("org.vib:sml:2.0.0-SNAPSHOT")
 
     implementation("org.slf4j:slf4j-api:2.0.17")
