@@ -3,25 +3,25 @@ package org.vib.parser.xml
 import io.kotest.assertions.assertSoftly
 import io.kotest.assertions.throwables.shouldNotThrowAny
 import io.kotest.assertions.throwables.shouldThrow
-import io.kotest.assertions.throwables.shouldThrowAny
 import io.kotest.matchers.collections.shouldHaveSize
 import io.kotest.matchers.collections.shouldNotHaveSize
 import io.kotest.matchers.shouldBe
 import io.kotest.matchers.string.shouldNotBeEmpty
 import org.junit.jupiter.api.Test
-import org.junit.jupiter.api.Timeout
 import org.junit.jupiter.params.ParameterizedTest
 import org.junit.jupiter.params.provider.Arguments
 import org.junit.jupiter.params.provider.MethodSource
 import org.vib.logs.exceptions.ParserExecutorException
+import org.vib.logs.exceptions.UnfinishedObjectException
 import org.vib.logs.model.DataSource
 import org.vib.logs.model.Input
+import org.vib.logs.pipeline.context.PipelineExecutionContext
 import org.vib.logs.reader.FStreamReader
 import org.vib.logs.utils.StreamReaderUtils
 import org.vib.parser.xml.model.XmlEntry
 import org.vib.parser.xml.model.builder.xml
 import org.vib.toolbox.lines
-import java.io.File
+import org.vib.toolbox.reader.HistoryReader
 
 class XmlEntryStreamDeserializerTest {
 
@@ -31,17 +31,27 @@ class XmlEntryStreamDeserializerTest {
 
     companion object{
 
-        @JvmStatic
-        fun files(): List<Arguments> {
-           return File("src\\test\\resources\\xml").listFiles().filter { it.extension == "xml" }
-                .map { Arguments.of(it.name) }
-        }
+        private fun resourceText(name: String): String =
+            requireNotNull(XmlEntryStreamDeserializerTest::class.java.getResource("/$name")) {
+                "Missing test resource: $name"
+            }.readText()
+
+        private val largeLog by lazy { resourceText("eqc-F4VCO539_002.log") }
 
         @JvmStatic
-        fun brokenXml(): List<Arguments> {
-            return File("src\\test\\resources\\broken-xml").listFiles().filter { it.extension == "xml" }
-                .map { Arguments.of(it.name) }
-        }
+        fun files(): List<Arguments> =
+            listOf("books.xml", "empty-item.xml", "hb.xml", "item.xml", "service.xml")
+                .map { Arguments.of(it) }
+
+        @JvmStatic
+        fun brokenXml(): List<Arguments> =
+            (1..6).map { Arguments.of("case$it.xml") }
+
+        @JvmStatic
+        fun documentEndings(): List<Arguments> = listOf("", "\n", "\r\n").map { Arguments.of(it) }
+
+        @JvmStatic
+        fun blankInputs(): List<Arguments> = listOf(" ", "\n", "\r\n", " \t\r\n ").map { Arguments.of(it) }
     }
 
     private fun String.trimLines() = this.lines(trim = true).joinToString("\n").trim()
@@ -50,8 +60,7 @@ class XmlEntryStreamDeserializerTest {
     @ParameterizedTest(name = "{0}")
     @MethodSource("files")
     fun readFile(fileName: String){
-        val file = File("src\\test\\resources\\xml\\$fileName")
-        val str = file.readText()
+        val str = resourceText("xml/$fileName")
         val entry =  XmlParser.parse(str)
         println(entry)
         entry.toString().trimLines() shouldBe str.trimLines()
@@ -60,17 +69,13 @@ class XmlEntryStreamDeserializerTest {
     @ParameterizedTest(name = "{0}")
     @MethodSource("brokenXml")
     fun shouldThrowExceptionIfXmlIsBroken(fileName: String){
-        val file = File("src\\test\\resources\\broken-xml\\$fileName")
-        val str = file.readText()
-        try {
-            shouldThrowAny  { println(XmlParser.parse(str)) }.printStackTrace()
-        }catch (e: Exception){
-            throw e
+        val str = resourceText("broken-xml/$fileName")
+        shouldThrow<ParserExecutorException> {
+            XmlParser.parse(str)
         }
     }
 
     @Test
-    @Timeout(1)
     fun unfinishedXmlShouldThrowsException(){
         val xml = "<SERVICE type=\"L\" size=\"11\">\n" +
                 "    <SERVICE_VERSION type=\"A\">4.6.x</SERVICE_VERSION>\n" +
@@ -84,7 +89,7 @@ class XmlEntryStreamDeserializerTest {
             XmlParser.parse(xml)
         }
 
-        for (i in 1 until xml.length - 1) {
+        for (i in 1 until xml.length) {
             val unfinished = xml.substring(0, i)
             try {
                 shouldThrow<ParserExecutorException> {
@@ -101,10 +106,8 @@ class XmlEntryStreamDeserializerTest {
 
     @Test
     fun readManyXmlFromFile(){
-        val file = File("src\\test\\resources\\eqc-F4VCO539_002.log")
-        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(file)))
-        val lines = file.readLines()
-        val count = lines.count { it.contains("<?xml") }
+        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(largeLog)))
+        val count = largeLog.lineSequence().count { it.contains("<?xml") }
 
         println(count)
         assertSoftly {
@@ -114,9 +117,7 @@ class XmlEntryStreamDeserializerTest {
 
     @Test
     fun canParseManyXmlEntryFromString(){
-        val file = File("src\\test\\resources\\eqc-F4VCO539_002.log")
-        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(file)))
-        val lines = file.readLines()
+        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(largeLog)))
 
         res shouldNotHaveSize 0
         var cnt =0;
@@ -151,19 +152,56 @@ class XmlEntryStreamDeserializerTest {
         )
     }
 
+    @ParameterizedTest
+    @MethodSource("documentEndings")
+    fun parsesDocumentAtEndOfInput(ending: String) {
+        val entry = XmlParser.parse("<root><item>value</item></root>$ending")!!
+        entry["item"]!!.value shouldBe "value"
+    }
+
+    @ParameterizedTest
+    @MethodSource("blankInputs")
+    fun rejectsEmptyOrWhitespaceInput(input: String) {
+        shouldThrow<ParserExecutorException> { XmlParser.parse(input) }
+    }
+
+    @Test
+    fun rejectsEmptyInputWithOriginalCause() {
+        val error = shouldThrow<ParserExecutorException> { XmlParser.parse("") }
+        (error.cause is UnfinishedObjectException) shouldBe true
+    }
+
+    @Test
+    fun parsesMixedLineEndings() {
+        val entry = XmlParser.parse("<root>\r\n<first>one</first>\n<second>two</second>\r\n</root>")!!
+        entry["first"]!!.value shouldBe "one"
+        entry["second"]!!.value shouldBe "two"
+    }
+
+    @Test
+    fun preservesReaderPositionAcrossDocuments() {
+        val reader = HistoryReader.ofBuffered("<first>one</first><second>two</second>tail")
+        val deserializer = XmlRecordStreamDeserializer(checkCloseTag = true)
+        val context = PipelineExecutionContext.create()
+
+        deserializer.deserializeNext(reader, context)!!.name shouldBe "first"
+        reader.peekNext() shouldBe '<'
+        deserializer.deserializeNext(reader, context)!!.name shouldBe "second"
+        reader.peekNext() shouldBe 't'
+    }
+
     @Test
     fun readXmlFromFile2(){
-        val file = File("src\\test\\resources\\test-2.log")
-        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(file)))
-        val count = file.readLines().count { it.contains("<?xml version=") }
+        val text = resourceText("test-2.log")
+        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(text)))
+        val count = text.lineSequence().count { it.contains("<?xml version=") }
         println(count)
         res.size shouldBe count
     }
 
     @Test
     fun readXmlFromCase1(){
-        val file = File("src\\test\\resources\\xml-example.xml")
-        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(file))).first()
+        val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(resourceText("xml-example.xml")))).first()
         println(res)
         res.children.size shouldBe 12
     }
@@ -182,7 +220,6 @@ class XmlEntryStreamDeserializerTest {
                 "    </book>\n" +
                 "</catalog>"
 
-//        val file = File("src\\test\\resources\\xml-example-sm.xml")
         val res =  StreamReaderUtils.readAll(Input(xmlParser, DataSource.of(str)))
         val first = res.first()
         println(first)

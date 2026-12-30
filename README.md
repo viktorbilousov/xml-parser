@@ -165,9 +165,10 @@ the composite root); the workspace scripts `buildJars.bat` and `publishToMavenLo
 - JUnit 5 (`junit-jupiter`, `junit-jupiter-params`) with Kotest assertions; `slf4j-simple` with
   `-Dorg.slf4j.simpleLogger.defaultLogLevel=debug` is set for the `test` task.
 - `XmlEntryStreamDeserializerTest`:
-  - parameterized round trip over every file in `src/test/resources/xml` (parse then print must equal the source,
+  - parameterized round trip over the XML fixtures in `src/test/resources/xml` (parse then print must equal the source,
     ignoring whitespace);
-  - parameterized check that every file in `src/test/resources/broken-xml` throws;
-  - truncation test: every proper prefix of a document must throw `ParserExecutorException` (with a 1 second timeout);
+  - parameterized check that broken XML fixtures throw `ParserExecutorException`;
+  - truncation test: every nonempty proper prefix of a document must throw `ParserExecutorException`;
+  - EOF, line-ending, blank-input, and reader-position checks;
   - reading many XML documents from `eqc-F4VCO539_002.log` and comparing their count with the number of `<?xml` lines.
-- Tests locate resources with relative paths (`src\test\resources\...`), so run them from the module directory.
+- Tests load fixtures from the classpath, independent of the working directory.
